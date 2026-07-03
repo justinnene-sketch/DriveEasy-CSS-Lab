@@ -1,0 +1,320 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/*GENERAL STYLING */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f4f7fa;
+    color:#333;
+    line-height:1.6;
+}
+/* HEADINGS*/
+h1{
+    text-align:center;
+    background:#0A4D8C;
+    color:white;
+    padding:25px;
+    letter-spacing:2px;
+}
+h2{
+    text-align:center;
+    margin-top:30px;
+    color:#0A4D8C;
+}
+h3{
+    color:#0A4D8C;
+    margin-bottom:15px;
+}
+/*NAVIGATION BAR*/
+nav{
+    background:#06294d;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:30px;
+    padding:18px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+nav a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    transition:.3s;
+    padding:10px 18px;
+    border-radius:5px;
+}
+nav a:hover{
+    background:#00AEEF;
+    color:white;
+    transform:translateY(-3px);
+}
+/*MAIN CONTENT */
+main{
+    width:90%;
+    margin:auto;
+    padding:30px;
+}
+/*PARAGRAPHS*/
+p{
+    margin:15px 0;
+    text-align:center;
+}
+/*IMAGE STYLING */
+img{
+    max-width:100%;
+    border-radius:12px;
+    transition:.4s;
+}
+img:hover{
+    transform:scale(1.04);
+    box-shadow:0 10px 25px rgba(0,0,0,.3);
+}
+/* Featured Image */
+.hero-image{
+    display:block;
+    margin:30px auto;
+    width:80%;
+    border-radius:15px;
+}
+/*SERVICES LIST */
+ul{
+    width:300px;
+    margin:20px auto;
+}
+ul li{
+    margin:10px 0;
+}
+/*
+   TABLE STYLING*/
+table{
+    width:90%;
+    margin:30px auto;
+    border-collapse:collapse;
+    background:white;
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+}
+table th{
+    background:#0A4D8C;
+    color:white;
+    padding:18px;
+}
+table td{
+    padding:15px;
+    text-align:center;
+}
+table tr:nth-child(even){
+    background:#f2f2f2;
+}
+
+table tr:hover{
+    background:#dfefff;
+    transition:.3s;
+}
+/*BUTTONS */
+button,
+input[type="submit"]{
+
+    background:#0A4D8C;
+    color:white;
+    border:none;
+    padding:15px 28px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+    font-size:16px;
+}
+button:hover,
+input[type="submit"]:hover{
+    background:#00AEEF;
+    transform:translateY(-4px);
+}
+/*FORMS */
+form{
+    width:60%;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+label{
+    font-weight:600;
+}
+
+input[type=text],
+input[type=email],
+input[type=tel],
+input[type=date],
+select,
+textarea{
+    width:100%;
+    padding:14px;
+    margin-top:8px;
+    margin-bottom:20px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    font-family:'Poppins',sans-serif;
+    transition:.3s;
+}
+
+input:focus,
+textarea:focus,
+select:focus{
+    outline:none;
+    border:2px solid #00AEEF;
+    box-shadow:0 0 10px rgba(0,174,239,.4);
+}
+/*FOOTER*/
+footer{
+    background:#06294d;
+    color:white;
+    text-align:center;
+    padding:30px;
+    margin-top:50px;
+}
+footer p{
+    margin:5px;
+}
+/* CARDS */
+.card{
+    background:white;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+    padding:20px;
+    transition:.4s;
+}
+.card:hover{ 
+    transform:translateY(-8px);
+
+}
+
+/* GALLERY GRID */
+
+.gallery{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+    padding:40px;
+
+}
+
+/* FLIP CARD */
+.flip-card{
+
+    background:transparent;
+    width:280px;
+    height:250px;
+    perspective:1000px;
+    margin:auto;
+
+}
+
+.flip-card-inner{
+
+    position:relative;
+    width:100%;
+    height:100%;
+    transition:transform .8s;
+    transform-style:preserve-3d;
+
+}
+
+.flip-card:hover .flip-card-inner{
+
+    transform:rotateY(180deg);
+
+}
+
+.flip-card-front,
+.flip-card-back{
+
+    position:absolute;
+    width:100%;
+    height:100%;
+    backface-visibility:hidden;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+
+}
+
+.flip-card-front{
+
+    background:white;
+
+}
+
+.flip-card-back{
+    background:#0A4D8C;
+    color:white;
+    transform:rotateY(180deg);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn{ 
+
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+section,
+table,
+form{
+    animation:fadeIn 1s;
+}
+/* Gallery Image Styling */
+.flip-card-front{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:white;
+}
+.flip-card-front img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:12px;
+}
+/* Centre button container */
+.button-container{
+    text-align:center;
+}
+/*Responsive Design*/
+@media(max-width:768px){
+nav{
+    flex-direction:column;
+}
+form{
+    width:90%;
+}
+table{
+    width:100%;
+    font-size:14px;
+}
+.hero-image{
+    width:95%;
+}
+h1{
+    font-size:28px;
+}
+}
